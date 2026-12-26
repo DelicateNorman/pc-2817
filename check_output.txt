@@ -1,0 +1,7 @@
+Lift moments, Gibbs gradient, both divergences, reciprocal drift and 20 rescaling jets passed
+Rejected 5 changes of dimension, normalization or sign
+gamma 0.2 sine mean 0.83116024347391902 S 5.0 excess 86.62954788
+gamma 1.0 sine mean 0.66039360298771356 S 1.0 excess 0.2258167735
+gamma 2.0 sine mean 0.526238843371219648 S 0.5 excess 0.02310896705
+gamma 10.0 sine mean 0.189010099954268381 S 0.4 excess 0.009433699902
+gamma 100.0 sine mean 0.0199880110560916505 S 0.08 excess 9.990357619e-5
