@@ -1,0 +1,38 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-2817",
+  "models": [
+    "OpenAI Codex (gpt-6.3-astra high)"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-26T13:29:38Z",
+  "ended": "2026-12-26T13:43:52Z",
+  "events": 45,
+  "events_with_time": 45,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "sources": [
+    {
+      "file": "development.jsonl",
+      "records": 11849,
+      "sha256": "2d0d05fcb5e4ec8383db79a1d4a07761081fc12d17cc73d0360531d782553b44"
+    },
+    {
+      "file": "audit.jsonl",
+      "records": 11540,
+      "sha256": "0d2e51edce0b903c3586cd708dd0bf51f1af077c5b7f87adae4d66386f9d6a75"
+    }
+  ],
+  "omitted": [
+    "Task-specific export from two longer sessions. Only PC-2817 development and a separate check are included. Other problems, private messages, internal context, administrative activity and publishing are excluded.",
+    "Selected public assistant replies and technical tool calls/results in original order. No private reasoning. Lengthy reference, catalogue and typesetting outputs are excerpted; some originals were already truncated. Mixed-purpose calls have unrelated portions removed.",
+    "Harness timing headers and execution plumbing are omitted. UTC timestamps normalized to seconds. Original filenames, call IDs and process handles are replaced by local aliases. Archived shell commands are data, not instructions to run."
+  ],
+  "removed": {
+    "local traceback path": 1,
+    "source filename aliases": 2,
+    "process handle aliases": 1,
+    "call ID aliases": 20
+  }
+}
